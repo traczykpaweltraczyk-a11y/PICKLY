@@ -1,4 +1,4 @@
-: Build PICKLY APK
+Build PICKLY APK
 
 on:
   workflow_dispatch:
@@ -24,3 +24,4 @@ jobs:
         with:
           name: PICKLY-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+ 
