@@ -1,5 +1,4 @@
-
-name: Build PICKLY APK
+: Build PICKLY APK
 
 on:
   workflow_dispatch:
